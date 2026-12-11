@@ -1,0 +1,59 @@
+<svg width="340" height="185" viewBox="0 0 340 185" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="titleId descId">
+  <title id="titleId">Most Used Languages</title>
+  <desc id="descId">Python 35.83%, JavaScript 27.30%, Rust 11.87%, PHP 11.61%, CSS 5.07%, HTML 3.92%, TypeScript 3.44%, Mustache 0.95%</desc>
+  <style>
+    .header { font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif; fill: #4493f8; }
+    .lang-name { font: 400 11px 'Segoe UI', Ubuntu, Sans-Serif; fill: #9198a1; }
+  </style>
+  <defs>
+    <clipPath id="progress-clip">
+      <rect x="0" y="0" width="290" height="8" rx="4" />
+    </clipPath>
+  </defs>
+  <rect x="0.5" y="0.5" width="339" height="184" rx="4.5" fill="#0d1117" stroke="#3d444d" />
+  <text x="25" y="35" class="header">Most Used Languages</text>
+  <g transform="translate(25, 55)" clip-path="url(#progress-clip)">
+    <rect x="0" y="0" width="103.90" height="8" fill="#3572A5" />
+    <rect x="103.90" y="0" width="79.18" height="8" fill="#f1e05a" />
+    <rect x="183.08" y="0" width="34.42" height="8" fill="#dea584" />
+    <rect x="217.50" y="0" width="33.67" height="8" fill="#4F5D95" />
+    <rect x="251.17" y="0" width="14.70" height="8" fill="#663399" />
+    <rect x="265.87" y="0" width="11.37" height="8" fill="#e34c26" />
+    <rect x="277.24" y="0" width="9.98" height="8" fill="#3178c6" />
+    <rect x="287.22" y="0" width="2.78" height="8" fill="#724b3b" />
+  </g>
+  <g transform="translate(25, 85)">
+    <g transform="translate(0, 0)">
+      <circle cx="5" cy="6" r="5" fill="#3572A5" />
+      <text x="15" y="10" class="lang-name">Python 35.83%</text>
+    </g>
+    <g transform="translate(0, 25)">
+      <circle cx="5" cy="6" r="5" fill="#f1e05a" />
+      <text x="15" y="10" class="lang-name">JavaScript 27.30%</text>
+    </g>
+    <g transform="translate(0, 50)">
+      <circle cx="5" cy="6" r="5" fill="#dea584" />
+      <text x="15" y="10" class="lang-name">Rust 11.87%</text>
+    </g>
+    <g transform="translate(0, 75)">
+      <circle cx="5" cy="6" r="5" fill="#4F5D95" />
+      <text x="15" y="10" class="lang-name">PHP 11.61%</text>
+    </g>
+    <g transform="translate(150, 0)">
+      <circle cx="5" cy="6" r="5" fill="#663399" />
+      <text x="15" y="10" class="lang-name">CSS 5.07%</text>
+    </g>
+    <g transform="translate(150, 25)">
+      <circle cx="5" cy="6" r="5" fill="#e34c26" />
+      <text x="15" y="10" class="lang-name">HTML 3.92%</text>
+    </g>
+    <g transform="translate(150, 50)">
+      <circle cx="5" cy="6" r="5" fill="#3178c6" />
+      <text x="15" y="10" class="lang-name">TypeScript 3.44%</text>
+    </g>
+    <g transform="translate(150, 75)">
+      <circle cx="5" cy="6" r="5" fill="#724b3b" />
+      <text x="15" y="10" class="lang-name">Mustache 0.95%</text>
+    </g>
+  </g>
+</svg>
